@@ -1,6 +1,6 @@
 # Pixelfed for TRMNL
 
-[![Build and Deploy](https://github.com/stephenyeargin/trmnl-pixelfed/actions/workflows/build.yml/badge.svg)](https://github.com/stephenyeargin/trmnl-pixelfed/actions/workflows/build.yml) [![TRMNL Recipe Connections](https://trmnl-badges.gohk.xyz/badge/connections?recipe=103958)](https://trmnl.com/recipes/103958)
+[![Build and Deploy](https://github.com/stephenyeargin/trmnl-pixelfed/actions/workflows/build.yml/badge.svg)](https://github.com/stephenyeargin/trmnl-pixelfed/actions/workflows/build.yml) [![TRMNL Recipe Connections](https://badges.trmnl.us/badge/connections?recipe=103958)](https://trmnl.com/recipes/103958)
 
 ![promo](assets/promo.png)
 
